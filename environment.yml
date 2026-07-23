@@ -1,0 +1,26 @@
+name: momba
+
+channels:
+  - conda-forge
+
+dependencies:
+  - gymnasium>=1.0.0
+  - gymnasium-mujoco
+  - gymnasium-box2d
+  - numpy>=1.21.0,<2.0.0
+  - pygame>=2.1.0
+  - scipy>=1.7.3
+  - pymoo>=0.6.0
+  - imageio
+  - moviepy
+  - seaborn
+  - cvxpy
+  - fire
+  - pip
+  - pip:
+    - torch --index-url https://download.pytorch.org/whl/cu128
+    - tqdm
+    - torchrl
+    - tensordict
+    - tyro
+    - wandb==0.23.0  # Bug in newer versions: https://github.com/wandb/wandb/issues/11112
